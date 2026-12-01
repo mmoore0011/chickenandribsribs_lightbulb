@@ -1,0 +1,2 @@
+# Unity text assets: keep line endings exactly as Unity wrote them
+Assets/** -text
